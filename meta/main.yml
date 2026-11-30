@@ -34,7 +34,7 @@ dependencies:
   - role: wcm_io_devops.jenkins_plugins
     src: https://github.com/Ebury/ansible-jenkins-plugins.git
     scm: git
-    version: 1.5.1-path-fix
+    version: E2E-2631
     jenkins_plugins_admin_username: "{{ jenkins_casc_admin_username }}"
     jenkins_plugins_admin_password: "{{ jenkins_casc_admin_password }}"
     jenkins_plugins_jenkins_hostname: "{{ jenkins_casc_jenkins_hostname }}"
